@@ -49,7 +49,7 @@ Python, pandas, numpy, matplotlib, seaborn, statsmodels, scipy, Jupyter Notebook
 - Преподаватель: Богушов А.К.
 - Эксперт 1: Лобанова Е.С.
 - Эксперт 2: Нуреева С.Р.
-- Эксперт 3: <укажите третьего эксперта>
+
 
 ## Ссылки
 
