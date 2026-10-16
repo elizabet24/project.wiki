@@ -85,8 +85,9 @@
 
 ## 5. Kanban-доска
 
-Доска создана в **GitHub Projects** репозитория:  
-`https://github.com/users/elizabet24/projects/1`
+Доска создана в **GitHub Projects**:
+- Список проектов: https://github.com/elizabet24/project/projects
+- Прямая ссылка на доску: https://github.com/users/elizabet24/projects/1
 
 ### Колонки (статусы)
 
