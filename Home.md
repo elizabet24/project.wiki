@@ -38,6 +38,8 @@ Python, pandas, numpy, matplotlib, seaborn, statsmodels, scipy, Jupyter Notebook
 ## Навигация по Wiki
 
 - [Home](Home) — текущая страница
+- [Team](Team) — команда и RACI-матрица
+- [Development](Development) — процесс разработки, DoD, Kanban
 - [Ideas](Ideas) — три идеи проектов
 - [Evaluation](Evaluation) — оценка и выбор идеи
 - [Concept](Concept) — концепция, устав, экономика
