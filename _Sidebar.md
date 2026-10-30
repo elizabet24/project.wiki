@@ -1,6 +1,9 @@
 ### Навигация
-
 - [Home](Home)
+- [Requirements](Requirements)
+- [Non-functional-requirements](Non-functional-requirements)
+- [Architecture](Architecture)
+- [WBS](WBS)
 - [Team](Team)
 - [Development](Development)
 - [Ideas](Ideas)
