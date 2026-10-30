@@ -1,0 +1,1 @@
+Функция generate_report(df) собирает результаты в Markdown-отчет.
