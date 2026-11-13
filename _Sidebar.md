@@ -1,6 +1,7 @@
 ### Навигация
 - [Home](Home)
 - [Requirements](Requirements)
+- [Estimation](Estimation)
 - [Non-functional-requirements](Non-functional-requirements)
 - [Architecture](Architecture)
 - [WBS](WBS)
