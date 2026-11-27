@@ -1,7 +1,7 @@
 # Budget — Стоимость проекта
 
 ## Ссылки на артефакты
-- **[Документ бюджета (Google Sheets)](https://docs.google.com/spreadsheets/d/10-DDuyfuIFGshCWmrjJqp1oIVZfnUd8qayEosmfZtp8/edit?usp=sharing)**
+- **[Документ бюджета (Google Sheets)](https://docs.google.com/spreadsheets/d/1nzcLOP97eCFEu2XliRVMwbooKbpjYzQx3kwA-Eq1EY0/edit?usp=sharing)**
 - [Kanban-доска проекта](https://github.com/users/elizabet24/projects/1)
 
 ## Описание листов Google Sheets
