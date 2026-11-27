@@ -23,5 +23,5 @@
 
 ## Сверка данных с GitHub Insights
 
-*(<img width="1240" height="633" alt="{7E8C81BC-AFEF-45B3-90A1-F6767278ED65}" src="https://github.com/user-attachments/assets/5a06bac9-b0ad-420b-a1e8-f79adea04635" />)*
+*<img width="1240" height="633" alt="{7E8C81BC-AFEF-45B3-90A1-F6767278ED65}" src="https://github.com/user-attachments/assets/5a06bac9-b0ad-420b-a1e8-f79adea04635" />*
 *(Суммы часов по фазам в GitHub Insights совпадают с данными на листе "Этапы": analysis — 4ч, design — 5ч, implementation — 30ч, testing — 10ч).*
