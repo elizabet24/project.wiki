@@ -8,6 +8,7 @@
 - [Development](Development)
 - [Estimation](Estimation)
 - [Budget](Budget)
+- [Pages](Pages)
 - [Ideas](Ideas)
 - [Evaluation](Evaluation)
 - [Concept](Concept)
