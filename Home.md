@@ -44,6 +44,13 @@ Python, pandas, numpy, matplotlib, seaborn, statsmodels, scipy, Jupyter Notebook
 - [Evaluation](Evaluation) — оценка и выбор идеи
 - [Concept](Concept) — концепция, устав, экономика
 - [Stakeholders](Stakeholders) — реестр заинтересованных сторон
+- [Requirements](Requirements) — функциональные требования
+- [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования
+- [Architecture](Architecture) — HLD-диаграмма
+- [WBS](WBS) — структурная декомпозиция работ
+- [Estimation](Estimation) — оценки задач и расписание
+- [Budget](Budget) — бюджет проекта и EVM
+- [Pages](Pages) — публикация документации на GitHub Pages
 
 ## Участники и эксперты
 
